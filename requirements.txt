@@ -4,3 +4,4 @@ sqlalchemy>=2.0
 snowflake-connector-python>=3.12
 snowflake-sqlalchemy>=1.6
 pytest>=8.0
+pyyaml>=6.0
